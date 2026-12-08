@@ -3,7 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Алёна Фамилия - риелтор</title>
+  <meta name="description" content="Алёна — персональный брокер недвижимости в Новосибирске. Помощь в покупке и продаже квартир, новостроек, загородной недвижимости, сопровождение сделок и ипотека.">
+  <meta name="keywords" content="риелтор Новосибирск, брокер недвижимости, купить квартиру, продажа квартиры, новостройки Новосибирск, загородная недвижимость, ипотека, сопровождение сделки">
+
+  <title>Алёна — персональный брокер недвижимости в Новосибирске</title>
   <link rel="stylesheet" href="style/style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -113,6 +116,8 @@
     </div>
   </section>
 
+
+
   <!-- Testimonials -->
   <section class="testimonials section" id="testimonials">
     <div class="container">
@@ -184,6 +189,7 @@
     <div class="container cta__inner" data-animate="fade-up">
       <h2 class="cta__title">Готовы найти свой идеальный дом?</h2>
       <p class="cta__subtitle">Свяжитесь со мной удобным для Вас способом</p>
+      
       <ul class="cta__contacts">
         <li class="cta__contact">
           <a href="tel:+79130140138" class="cta__contact-link">
@@ -216,6 +222,17 @@
           </a>
         </li>
       </ul>
+
+      <form class="cta__form" action="#" method="POST">
+
+        <div class="cta__form-row">
+          <input type="text" class="cta__input" name="name" placeholder="Ваше имя" required>
+          <input type="tel" class="cta__input" name="phone" placeholder="Телефон" required>
+        </div>
+        <input type="email" class="cta__input" name="email" placeholder="Email" required>
+        <textarea class="cta__textarea" name="message" placeholder="Сообщение" rows="4"></textarea>
+        <button type="submit" class="btn btn--outline">Отправить</button>
+      </form>
       
     </div>
   </section>
