@@ -132,3 +132,48 @@ function highlightNav() {
 }
 
 window.addEventListener('scroll', highlightNav, { passive: true });
+
+// ===== Form submission =====
+// const ctaForm = document.querySelector('.cta__form');
+
+// if (ctaForm) {
+//   ctaForm.addEventListener('submit', function(e) {
+//     e.preventDefault();
+
+//     const formData = new FormData(this);
+//     const submitBtn = this.querySelector('button[type="submit"]');
+//     const originalText = submitBtn.textContent;
+
+//     submitBtn.textContent = 'Отправка...';
+//     submitBtn.disabled = true;
+
+//     fetch(this.action, {
+//       method: 'POST',
+//       body: formData,
+//       headers: { 'Accept': 'application/json' }
+//     })
+//     .then(response => {
+//       if (response.ok) {
+//         this.innerHTML = `
+//           <div class="cta__success">
+//             <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+//               <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+//               <polyline points="22 4 12 14.01 9 11.01"/>
+//             </svg>
+//             <h3 class="cta__success-title">Спасибо!</h3>
+//             <p class="cta__success-text">Ваше сообщение отправлено. Я свяжусь с вами в ближайшее время.</p>
+//           </div>
+//         `;
+//       } else {
+//         submitBtn.textContent = originalText;
+//         submitBtn.disabled = false;
+//         alert('Произошла ошибка при отправке. Пожалуйста, попробуйте ещё раз или свяжитесь через мессенджер.');
+//       }
+//     })
+//     .catch(() => {
+//       submitBtn.textContent = originalText;
+//       submitBtn.disabled = false;
+//       alert('Произошла ошибка при отправке. Пожалуйста, попробуйте ещё раз или свяжитесь через мессенджер.');
+//     });
+//   });
+// }

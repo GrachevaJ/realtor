@@ -187,6 +187,7 @@
     <div class="container cta__inner" data-animate="fade-up">
       <h2 class="cta__title">Готовы найти свой идеальный дом?</h2>
       <p class="cta__subtitle">Свяжитесь со мной удобным для Вас способом</p>
+      
       <ul class="cta__contacts">
         <li class="cta__contact">
           <a href="tel:+79130140138" class="cta__contact-link">
@@ -219,6 +220,17 @@
           </a>
         </li>
       </ul>
+
+      <form class="cta__form" action="send.php" method="POST">
+
+        <div class="cta__form-row">
+          <input type="text" class="cta__input" name="name" placeholder="Ваше имя" required>
+          <input type="tel" class="cta__input" name="phone" placeholder="Телефон" required>
+        </div>
+        <input type="email" class="cta__input" name="email" placeholder="Email" required>
+        <textarea class="cta__textarea" name="message" placeholder="Сообщение" rows="4"></textarea>
+        <button type="submit" class="btn btn--outline">Отправить</button>
+      </form>
       
     </div>
   </section>
